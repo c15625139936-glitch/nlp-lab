@@ -1,0 +1,4 @@
+out/*.run.log
+out/verify.log
+__pycache__/
+*.pyc
